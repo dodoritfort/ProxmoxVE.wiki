@@ -160,3 +160,9 @@ Voici le déroulement de l'installation.
 > Location of sets : [done]
 
 > CONGRATULATIONS!
+
+## Documentation
+
+[https://servernetworktech.com/2012/12/proxmox-and-using-nat-with-a-virtual-machine/](https://servernetworktech.com/2012/12/proxmox-and-using-nat-with-a-virtual-machine/)
+
+[http://help.ovh.co.uk/Proxmox](http://help.ovh.co.uk/Proxmox)
