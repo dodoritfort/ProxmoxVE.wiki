@@ -45,9 +45,35 @@ Se déconnecter de l'interface Proxmox puis s'y reconnecter avec les identifiant
 
 ## 4. Sécuriser son accès SSH
 
+> sudo nano /etc/ssh/sshd_config
+
+Changer le port SSH de `22` vers le port `9022` par exemple.
+
+Passer la ligne `PermitRootLogin` à `no`.
+
+Redémarrer le service SSH et se reconnecter via le bon port.
+
+> sudo /etc/init.d/ssh restart
+
 ***
 
 ## 5. Mettre à jour le système
+
+Se connecter en SSH sur le serveur, puis passer en `root`.
+
+> su -
+
+Supprimer le dépôt entreprise.
+
+> sed -i.bak 's|deb https://enterprise.proxmox.com/debian jessie pve-enterprise|\# deb https://enterprise.proxmox.com/debian jessie pve-enterprise|' /etc/apt/sources.list.d/pve-enterprise.list
+
+Ajouter le dépôt no-subscription.
+
+> echo "deb http://download.proxmox.com/debian jessie pve-no-subscription" > /etc/apt/sources.list.d/pve-no-sub.list
+
+> apt-get update
+
+> apt-get upgrade
 
 ***
 
