@@ -39,6 +39,8 @@ Cliquer sur `Groupes`, puis sur le bouton `créer` et renseigner comme nom `admi
 
 Cliquer sur `Utilisateurs`, puis sur le bouton `Ajouter` et renseigner le nom de l'utilisateur nouvellement créé. Spécifier aussi que cet utilisateur fait parti du groupe `admin`. Valider en cliquant sur le bouton `Ajouter`.
 
+Ensuite cliquer sur `Permissions`. Dans chemin, noter `/`. Groupe `admin`. Rôle `Administrator`. Cliquer sur `Ajouter`.
+
 Se déconnecter de l'interface Proxmox puis s'y reconnecter avec les identifiants du nouvel utilisateur.
 
 ***
@@ -78,5 +80,9 @@ Ajouter le dépôt no-subscription.
 ***
 
 ## 6. Activer le pare-feu
+
+Avant toute chose, pour éviter de se bloquer soit-même, il est important d'accepter les connections sur le port 8006 pour l'interface web ainsi que le port 9022 pour l'accès en SSH.
+
+
 
 ***
