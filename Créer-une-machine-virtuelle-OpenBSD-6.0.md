@@ -63,3 +63,61 @@ Sous `Datacenter` \ `nsxxxxxx`, clique-droit sur `OpenBSD` puis **Démarrer**.
 
 Se rendre ensuite sur l'onglet `Console` pour accéder à l'affichage graphique.
 
+## Installation de OpenBSD
+
+> I(nstall)
+
+> Keyboard layout : fr
+
+> System hostname : openbsd
+
+> Network interface to configure : [em0]
+
+> IPv4 : 10.99.0.1
+
+> Netmask : 255.255.255.0
+
+> IPv6 : [none]
+
+> [done]
+
+> Default IPv4 route : 10.99.0.254
+
+> DNS domain name : votredomaine.fr
+
+> DNS nameserver : 213.186.33.99
+
+> Password for root : 
+
+> Start sshd by default ? [yes]
+
+> Do you expect ro un the X Window System : no
+
+> Setup a user : [no]
+
+> Allow root ssh login : [no]
+
+> What timezone : [Europe/Paris]
+
+> Which disk : [wd0]
+
+> Use (W)hole disk MBR : [whole]
+
+> Use (C)ustomer layout : c
+
+> a
+
+> Partition [a]
+
+> Offset : [64]
+
+> Size : [67103441]
+
+> FS type : [4.2BSD]
+
+> Mount point : /
+
+> w
+
+> q
+
