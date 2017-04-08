@@ -1,5 +1,11 @@
 # Créer une machine virtuelle OpenBSD 6.0
 
+## Introduction
+
+L'objectif est de créer une machine virtuelle OpenBSD 6.0 avec une seule partition.
+
+Il faudra que cette machine virtuelle soit accessible en SSH depuis l'extérieur.
+
 ## Paramétrer le réseau sur Proxmox
 
 Se connecter au serveur en SSH.
@@ -65,6 +71,8 @@ Se rendre ensuite sur l'onglet `Console` pour accéder à l'affichage graphique.
 
 ## Installation de OpenBSD
 
+Voici le déroulement de l'installation.
+
 > I(nstall)
 
 > Keyboard layout : fr
@@ -121,3 +129,26 @@ Se rendre ensuite sur l'onglet `Console` pour accéder à l'affichage graphique.
 
 > q
 
+> Location of sets : [http]
+
+> HTTP Proxy URL : [none]
+
+> HTTP Server : [ftp.fr.openbsd.org]
+
+> Server directory : [pub/OpenBSD/6.0/amd64]
+
+> Set name(s) ?
+
+> bsd.mp
+
+> -g* -x*
+
+> xbase60.tgz
+
+> xshare60.tgz
+
+> Set name(s) : [done]
+
+> Location of sets : [done]
+
+> CONGRATULATIONS!
