@@ -83,6 +83,4 @@ Ajouter le dépôt no-subscription.
 
 Avant toute chose, pour éviter de se bloquer soit-même, il est important d'accepter les connections sur le port 8006 pour l'interface web ainsi que le port 9022 pour l'accès en SSH.
 
-
-
 ***
