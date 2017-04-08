@@ -2,7 +2,7 @@
 
 ## Introduction
 
-L'objectif est de créer une machine virtuelle OpenBSD 6.0 avec une seule partition.
+L'objectif est de créer une machine virtuelle OpenBSD 6.0 avec une seule partition et d'utiliser cette machine avec NextCloud.
 
 Il faudra que cette machine virtuelle soit accessible en SSH depuis l'extérieur.
 
@@ -27,16 +27,25 @@ Et ajouter le code suivant dedans.
 ```
 auto vmbr2
 iface vmbr2 inet static
-	address 10.99.0.254
-	netmask 255.255.255.0
-	bridge_ports none
-	bridge_stp off
-	bridge_fd 0
-	post-up echo 1 > /proc/sys/net/ipv4/ip_forward
-	post-up iptables -t nat -A POSTROUTING -s '10.99.0.0/24' -o vmbr0 -j MASQUERADE
-	post-down iptables -t nat -D POSTROUTING -s '10.99.0.0/24' -o vmbr0 -j MASQUERADE
-	post-up iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 1022 -j DNAT --to 10.99.0.1:22
-	post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 1022 -j DNAT --to 10.99.0.1:22
+        address 10.99.0.254
+        netmask 255.255.255.0
+        bridge_ports none
+        bridge_stp off
+        bridge_fd 0
+        post-up echo 1 > /proc/sys/net/ipv4/ip_forward
+        post-up iptables -t nat -A POSTROUTING -s '10.99.0.0/24' -o vmbr0 -j MASQUERADE
+        post-down iptables -t nat -D POSTROUTING -s '10.99.0.0/24' -o vmbr0 -j MASQUERADE
+        # Routage SSH
+        post-up iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 1022 -j DNAT --to 10.99.0.1:22
+        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 1022 -j DNAT --to 10.99.0.1:22
+        # Routage HTTPS
+        post-up iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 80 -j DNAT --to 10.99.0.1:80
+        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 80 -j DNAT --to 10.99.0.1:80
+        post-up iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 443 -j DNAT --to 10.99.0.1:443
+        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 443 -j DNAT --to 10.99.0.1:443
+        # Routage BDD
+        post-up iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 3306 -j DNAT --to 10.99.0.1:3306
+        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 3306 -j DNAT --to 10.99.0.1:3306
 ```
 
 Redémarrer le serveur.
