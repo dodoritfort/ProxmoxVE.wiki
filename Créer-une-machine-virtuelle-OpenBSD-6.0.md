@@ -8,6 +8,14 @@ Il faudra que cette machine virtuelle soit accessible en SSH depuis l'extérieur
 
 ## Paramétrer le réseau sur Proxmox
 
+### Objectif(s)
+
+Créer un pont réseau `vmbr2` et un réseau personnel `10.99.0.0/24`, sans DHCP.
+
+Accéder à la machine virtuelle en SSH depuis n'importe où.
+
+### Action(s)
+
 Se connecter au serveur en SSH.
 
 Modifier le fichier `/etc/network/interfaces`.
