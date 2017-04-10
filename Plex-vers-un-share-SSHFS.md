@@ -1,6 +1,6 @@
 Plex vers un share SSHFS
 
-> sshfs -o allow_other _rtorrent@10.99.0.3:Telechargements/download /media/multimedia
+> sshfs -o allow_other user@10.xx.xx.x:folder /media/multimedia
 
 A tester ensuite :
 > sudo find /media/multimedia -type d -print -exec chmod 755 {} \;
