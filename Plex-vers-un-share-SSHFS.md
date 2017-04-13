@@ -1,5 +1,7 @@
 Plex vers un share SSHFS
 
+> pkg install fusefs-sshfs
+
 > sshfs -o allow_other user@10.xx.xx.x:folder /media/multimedia
 
 A tester ensuite :
