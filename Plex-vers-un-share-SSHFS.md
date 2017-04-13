@@ -1,6 +1,10 @@
 # Plex vers un share SSHFS sur un autre serveur (ex: VM)
 
+Installer le paquet suivant pour pouvoir faire un montage SSHFS.
+
 > pkg install fusefs-sshfs
+
+Permettre à FuseFS de démarrer automatiquement au boot.
 
 > nano /etc/rc.conf
 
@@ -8,13 +12,23 @@
 fusefs_enable="YES"
 ```
 
+Charger manuellement le module fuse.ko utilisé par FuseFS.
+
+> kldload fuse.ko
+
+Permettre au module fuse.ko de démarrer automatiquement au boot.
+
 > nano /boot/loader.conf
 
 ```
 fuse_load="YES"
 ```
 
+Créer le répertoire qui servira de point de montage.
+
 > mkdir /media/multimedia
+
+Monter le répertoire distant sur notre point de montage.
 
 > sshfs -o allow_other user@IP_SERVEUR:folder/ /media/multimedia
 
