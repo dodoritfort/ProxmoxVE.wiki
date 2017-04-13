@@ -37,3 +37,7 @@ Monter le répertoire distant sur notre point de montage.
 A tester ensuite :
 > sudo find /media/multimedia -type d -print -exec chmod 755 {} \;
 > sudo find /media/multimedia -type f -print -exec chmod 644 {} \;
+
+***
+
+Documentation : [https://www.freebsd.org/cgi/man.cgi?query=sshfs](https://www.freebsd.org/cgi/man.cgi?query=sshfs)
