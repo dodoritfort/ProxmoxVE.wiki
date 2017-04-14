@@ -1,4 +1,4 @@
-> pkg_add -i nano wget bzip2
+> pkg_add -i nano wget bzip2 certbot
 
 > pkg_add -i php-5.6.30
 
