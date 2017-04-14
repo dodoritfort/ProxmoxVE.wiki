@@ -6,6 +6,8 @@ Installer le paquet plexmediaserver.
 
 Démarrer manuellement plexmediaserver.
 
+> service plexmediaserver start
+
 > /usr/local/etc/rc.d/plexmediaserver start
 
 Permettre à plexmediaserver de démarrer automatiquement au boot.
@@ -16,11 +18,11 @@ Permettre à plexmediaserver de démarrer automatiquement au boot.
 plexmediaserver_enable="YES"
 ```
 
-Vérifier qu'il est bien démarrer.
+Vérifier qu'il est bien démarrer à l'aide de l'un des commandes suivantes.
 
 > service plexmediaserver status
 
-Ou encore avec...
+> /usr/local/etc/rc.d/plexmediaserver status
 
 > ps -aux | grep plex
 
