@@ -60,3 +60,16 @@ types {
 
 > chown -R www:daemon /var/www/htdocs/nextcloud
 
+> pkg_add -i pkg_add -i php-zip-5.6.30 php-gd-5.6.30 php-curl-5.6.30 php-intl-5.6.30 php-bz2-5.6.30 pecl-redis icu4c
+
+> cp /etc/php-5.6.sample/* /etc/php-5.6/
+
+> nano /etc/php-5.6.ini
+
+```
+post_max_size = 5000M
+upload_max_filesize = 5000M
+```
+
+> rcctl restart php56_fpm
+
