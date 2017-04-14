@@ -7,4 +7,5 @@ Table des matières :
 3. [Créer une machine virtuelle OpenBSD 6.0](https://github.com/dodoritfort/ProxmoxVE/wiki/Cr%C3%A9er-une-machine-virtuelle-OpenBSD-6.0)
 
 
+x. [Installer Plex sur FreeBSD 11.0](https://github.com/dodoritfort/ProxmoxVE/wiki/Installer-Plex-sur-FreeBSD-11.0)
 x. [Plex vers un share SSHFS sur un autre serveur (ex: VM)](https://github.com/dodoritfort/ProxmoxVE/wiki/Plex-vers-un-share-SSHFS)
