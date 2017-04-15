@@ -11,26 +11,22 @@
 > nano /etc/httpd.conf
 
 ```
-# $OpenBSD: httpd.conf,v 1.14 2015/02/04 08:39:35 florian Exp $
-
-#
-# Macros
-#
-ext_addr="*"
-
-#
-# Global Options
-#
-# prefork 3
-
-#
-# Servers
-#
+# $OpenBSD: httpd.conf,v 1.16 2016/09/17 20:05:59 tj Exp $
 
 server "cloud.votredomaine.fr" {
-        listen on $ext_addr port 80
-        root "/htdocs/cloud/"
+        listen on * port 80
+        root "/htdocs/nextcloud/"
         directory index index.php
+
+        # Set max upload size to 3Gb (in bytes)
+        connection max request body 537919488
+
+        # First deny access to the specified files
+        location "/db_structure.xml" { block }
+        location "/.ht*"             { block }
+        location "/README"           { block }
+        location "/data*"            { block }
+        location "/config*"          { block }
 
         location "/*.php*" {
                 fastcgi socket "/run/php-fpm.sock"
@@ -41,7 +37,6 @@ server "cloud.votredomaine.fr" {
 types {
         include "/usr/share/misc/mime.types"
 }
-#
 ```
 
 > httpd -n
@@ -73,3 +68,47 @@ upload_max_filesize = 5000M
 
 > rcctl restart php56_fpm
 
+> pkg_add -i mariadb-server php-pdo_mysql-5.6.30 php-mysql-5.6.30
+
+> /usr/local/bin/mysql_install_db
+
+> nano /etc/login.conf
+
+Et ajouter à la fin du fichier.
+
+```
+mysqld:\
+	:openfiles-cur=1024:\
+	:openfiles-max=2048:\
+	:tc=daemon:
+```
+
+> [ -f /etc/login.conf.db ] && cap_mkdb /etc/login.conf
+
+> rcctl enable mysqld && rcctl start mysqld
+
+> /usr/local/bin/mysql_secure_installation
+
+PS : Le mot de passe par défaut est `vide`. Donc il suffit de valider en appuyant sur la touche Entrée lorsque le script demandera le mot de passe root actuel.
+
+> install -d -m 0711 -o _mysql -g _mysql /var/www/var/run/mysql
+
+> nano /etc/my.cnf
+
+```
+[client]
+	socket = /var/www/var/run/mysql/mysql.sock
+
+[mysqld]
+	socket = /var/www/var/run/mysql/mysql.sock
+```
+
+> rcctl restart mysqld
+
+> mysql -u root -p
+
+> CREATE DATABASE nextcloud;
+
+> CREATE USER 'nextcloud'@'localhost' IDENTIFIED BY 'votremotdepasse';
+
+> GRANT ALL PRIVILEGES ON nextcloud.* TO 'nextcloud'@'localhost';
