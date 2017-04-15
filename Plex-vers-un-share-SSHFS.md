@@ -4,6 +4,8 @@ Installer le paquet suivant pour pouvoir faire un montage SSHFS.
 
 > pkg install fusefs-sshfs
 
+_Sous OpenBSD, il faut installer le paquet `sshfs-fuse`_
+
 Permettre à FuseFS de démarrer automatiquement au boot.
 
 > nano /etc/rc.conf
