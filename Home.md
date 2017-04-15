@@ -9,3 +9,4 @@ Table des matières :
 
 1. [Installer Plex sur FreeBSD 11.0](https://github.com/dodoritfort/ProxmoxVE/wiki/Installer-Plex-sur-FreeBSD-11.0)
 2. [Plex vers un share SSHFS sur un autre serveur (ex: VM)](https://github.com/dodoritfort/ProxmoxVE/wiki/Plex-vers-un-share-SSHFS)
+3. [OpenBSD + relayd pour rediriger un sous-domaine vers une VM du réseau interne](https://github.com/dodoritfort/ProxmoxVE/wiki/OpenBSD---relayd-pour-rediriger-un-sous-domaine-vers-une-VM-du-r%C3%A9seau-interne)
