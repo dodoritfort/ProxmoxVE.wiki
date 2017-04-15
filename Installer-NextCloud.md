@@ -55,7 +55,7 @@ types {
 
 > chown -R www:daemon /var/www/htdocs/nextcloud
 
-> pkg_add -i pkg_add -i php-zip-5.6.30 php-gd-5.6.30 php-curl-5.6.30 php-intl-5.6.30 php-bz2-5.6.30 pecl-redis icu4c
+> pkg_add -i pkg_add -i php-zip-5.6.30 php-gd-5.6.30 php-curl-5.6.30 php-intl-5.6.30 php-bz2-5.6.30 pecl-redis icu4c php-mysqli-5.6.30
 
 > cp /etc/php-5.6.sample/* /etc/php-5.6/
 
