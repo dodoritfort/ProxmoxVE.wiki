@@ -11,7 +11,7 @@ table <plex>    { 10.99.0.2 }
 
 http protocol "votredomaine" {
         match request quick header "Host" value "cloud.votredomaine.fr" forward to <cloud>
-        match request quick header "Host" value "torrent.dodorifort.xyz" forward to <torrent>
+        match request quick header "Host" value "torrent.votredomaine" forward to <torrent>
         match request quick header "Host" value "plex.votredomaine.fr" forward to <plex>
 }
 
