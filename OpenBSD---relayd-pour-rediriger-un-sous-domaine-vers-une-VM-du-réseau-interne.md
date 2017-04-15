@@ -34,6 +34,16 @@ relay "torrent" {
 }
 ```
 
+Vérifier que la configuration ne comporte pas d'erreur.
+
+> relayd -n
+
+Puis recharger la configure et/ou redémarrer le service.
+
+> rcctl reload rleayd
+
+> rcctl restart relayd
+
 ***
 
 Documentation : [http://man.openbsd.org/relayd.8](http://man.openbsd.org/relayd.8)
