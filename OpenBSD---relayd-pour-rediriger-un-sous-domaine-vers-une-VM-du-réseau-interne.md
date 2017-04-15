@@ -40,7 +40,7 @@ Vérifier que la configuration ne comporte pas d'erreur.
 
 Puis recharger la configure et/ou redémarrer le service.
 
-> rcctl reload rleayd
+> rcctl reload relayd
 
 > rcctl restart relayd
 
