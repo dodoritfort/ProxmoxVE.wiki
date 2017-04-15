@@ -38,4 +38,4 @@ relay "torrent" {
 
 Documentation : [http://man.openbsd.org/relayd.8](http://man.openbsd.org/relayd.8)
 
-Documentation : [http://man.openbsd.org/cgi-bin/man.cgi/OpenBSD-current/man5/relayd.conf.5?query=relayd.conf%26sec=5#x52454c415953](http://man.openbsd.org/cgi-bin/man.cgi/OpenBSD-current/man5/relayd.conf.5?query=relayd.conf%26sec=5#x52454c415953)
+Documentation : [http://man.openbsd.org/cgi-bin/man.cgi/OpenBSD-current/man5/relayd.conf](http://man.openbsd.org/cgi-bin/man.cgi/OpenBSD-current/man5/relayd.conf)
