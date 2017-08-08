@@ -1,4 +1,4 @@
-# Sécuriser le serveur après l'installation
+# Configuration de base après l'installation
 
 ## Changer le mot de passe ''root''
 
