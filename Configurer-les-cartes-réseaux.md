@@ -43,11 +43,11 @@ iface vmbr2 inet static
         post-down iptables -t nat -D POSTROUTING -s '10.0.0.0/24' -o vmbr0 -j MASQUERADE
  
         # Port forwarding
-        post-up   iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 0:8005       -j DNAT --to 10.0.0.1
-        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 0:8005       -j DNAT --to 10.0.0.1
+        post-up   iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 0:8005     -j DNAT --to 10.0.0.1
+        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 0:8005     -j DNAT --to 10.0.0.1
                 # Port 8006 reserved for Proxmox
-        post-up   iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 8007:9021    -j DNAT --to 10.0.0.1
-        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 8007:9021    -j DNAT --to 10.0.0.1
+        post-up   iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 8007:9021  -j DNAT --to 10.0.0.1
+        post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 8007:9021  -j DNAT --to 10.0.0.1
                 # Port 9022 reserved for SSH on Proxmox server
         post-up   iptables -t nat -A PREROUTING -i vmbr0 -p tcp --dport 9023:65535 -j DNAT --to 10.0.0.1
         post-down iptables -t nat -D PREROUTING -i vmbr0 -p tcp --dport 9023:65535 -j DNAT --to 10.0.0.1
