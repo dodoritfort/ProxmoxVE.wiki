@@ -16,7 +16,7 @@ Changer le mot de passe du compte root avec la commande suivante.
 
 > adduser nom_du_nouvel_utilisateur sudo
 
-## Ajouter le nouvel utilisateur au groupe admin
+## Rendre ce nouvel utilisateur administrateur Proxmox
 
 Se rendre sur l'interface Proxmox [https://votreserveur:8006/](https://votreserveur:8006/) et s'y connecter avec le compte root.
 
