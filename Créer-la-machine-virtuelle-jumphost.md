@@ -50,5 +50,10 @@ Disque à partitionner : SCSI1 (sda)
 Schéma de partitionnement : Tout dans une seule partition
 Terminer le partitionnement  et appliquer les changements
 Faut-il appliquer les changements sur les disques ? Oui
-
+Faut-il analyser un autre CD ou DVD ? Non
+Pays du mirroir de l'archive Debian : France
+Miroir de l'archive Debian : ftp.fr.debian.org
+Mandataire HTTP :
+Souhaitez-vous participer à l'étude de statistique sur l'utilisation des paquets ? Non
+Logiciels à installer : environnement de bureau Debian + Xfce + serveur SSH + utilitaires usuels du système
 ```
