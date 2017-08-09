@@ -28,3 +28,27 @@ Onglet CPU - Coeurs : 4
 Onglet Mémoire - Mémoire (MB) : 4096
 Onglet Réseau - Accès par pont - Pont : vmbr3
 ```
+
+## Installer Debian
+
+Se rendre sur `Console` puis cliquer sur `Démarrer` pour démarrer la machine virtuelle.
+
+L'installation de Debian va démarrer automatiquement.
+
+```
+Installer boot menu : Install
+Language : French
+Pays : France
+Clavier : Français
+Nom de machine : jumphost
+Domaine :
+Mot de passe superutilisateur : xxxxxx
+Nom nouvel utilisateur : xxxxxx
+Mot de passé nouvel utilisateur : xxxxxx
+Méthode de partitionnement : Assisté - utilizer un disque entire
+Disque à partitionner : SCSI1 (sda)
+Schéma de partitionnement : Tout dans une seule partition
+Terminer le partitionnement  et appliquer les changements
+Faut-il appliquer les changements sur les disques ? Oui
+
+```
