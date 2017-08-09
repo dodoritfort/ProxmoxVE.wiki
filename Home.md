@@ -8,6 +8,7 @@ Table des matières :
 4. [Configurer les cartes réseaux](https://github.com/dodoritfort/ProxmoxVE/wiki/Configurer-les-cartes-r%C3%A9seaux)
 5. [Créer la machine virtuelle firewall](https://github.com/dodoritfort/ProxmoxVE/wiki/Cr%C3%A9er-la-machine-virtuelle-firewall)
 6. [Créer la machine virtuelle jumphost](https://github.com/dodoritfort/ProxmoxVE/wiki/Cr%C3%A9er-la-machine-virtuelle-jumphost)
+7. [Créer un serveur web sous OpenBSD 6.1](https://github.com/dodoritfort/ProxmoxVE/wiki/Cr%C3%A9er-un-serveur-web-sous-OpenBSD-6.1)
 
 [Créer une machine virtuelle OpenBSD 6.0](https://github.com/dodoritfort/ProxmoxVE/wiki/Cr%C3%A9er-une-machine-virtuelle-OpenBSD-6.0)
 [Installer Plex sur FreeBSD 11.0](https://github.com/dodoritfort/ProxmoxVE/wiki/Installer-Plex-sur-FreeBSD-11.0)
