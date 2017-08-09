@@ -56,4 +56,7 @@ Miroir de l'archive Debian : ftp.fr.debian.org
 Mandataire HTTP :
 Souhaitez-vous participer à l'étude de statistique sur l'utilisation des paquets ? Non
 Logiciels à installer : environnement de bureau Debian + Xfce + serveur SSH + utilitaires usuels du système
+Installer le programme de démarrage GRUB sur le secteur d'amorçage ? Oui
+Périphérique où sera installé le programme de démarrage : /dev/sda
+Installation terminée: Continuer
 ```
