@@ -62,3 +62,39 @@ Installation terminée: Continuer
 ```
 
 ## Installer x2go pour la prise de contrôle à distance
+
+Se connecter sur le système et ouvrir un `terminal`.
+
+Se connecter en `root`.
+
+> su -
+
+Créer le fichier `x2go.list`.
+
+> nano /etc/apt/sources.list.d/x2go.list
+
+Et y ajouter les lignes suivantes.
+
+```
+# X2Go Repository (release builds)
+deb http://packages.x2go.org/debian stretch main
+# X2Go Repository (sources of release builds)
+deb-src http://packages.x2go.org/debian stretch main
+
+# X2Go Repository (nightly builds)
+#deb http://packages.x2go.org/debian stretch heuler
+# X2Go Repository (sources of nightly builds)
+#deb-src http://packages.x2go.org/debian stretch heuler
+```
+
+Synchroniser les paquets.
+
+> apt-get update
+
+Installer `x2go-keyring`.
+
+> apt-get install x2go-keyring && apt-get update
+
+Puis installer `x2goserver` et `x2goserver-xsession`.
+
+> apt-get install x2goserver x2goserver-xsession
