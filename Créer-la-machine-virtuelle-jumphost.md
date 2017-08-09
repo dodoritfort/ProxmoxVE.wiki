@@ -60,3 +60,5 @@ Installer le programme de démarrage GRUB sur le secteur d'amorçage ? Oui
 Périphérique où sera installé le programme de démarrage : /dev/sda
 Installation terminée: Continuer
 ```
+
+## Installer x2go pour la prise de contrôle à distance
