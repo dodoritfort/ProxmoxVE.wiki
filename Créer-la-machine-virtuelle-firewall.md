@@ -13,3 +13,7 @@ Récupérer le lien de la dernière version de pfSense sur leur site [https://ww
 Télécharger l'image.
 
 > sudo wget https://frafiles.pfsense.org/mirror/downloads/pfSense-CE-2.3.4-RELEASE-amd64.iso.gz
+
+Décompresser ensuite l'image.
+
+> sudo gunzip pfSense-CE-2.3.4-RELEASE-amd64.iso.gz
