@@ -122,3 +122,5 @@ Installer `x2go-keyring`.
 Puis installer `x2goserver` et `x2goserver-xsession`.
 
 > apt-get install x2goserver x2goserver-xsession
+
+Pour verifier que tout fonctionne, ouvrir x2go et tenter de se connecter au serveur.
