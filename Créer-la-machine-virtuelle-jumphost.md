@@ -98,3 +98,27 @@ Installer `x2go-keyring`.
 Puis installer `x2goserver` et `x2goserver-xsession`.
 
 > apt-get install x2goserver x2goserver-xsession
+
+## Rediriger le traffic pour accéder à la VM en SSH
+
+Pour accéder à la machine virtuelle en SSH il faut, depuis pfSense, rediriger le traffic du port 222 (par exemple) vers le port 22 de celle-ci.
+
+Accéder à la machine virtuelle via l'interface Proxmox afin d'avoir une interface graphique.
+
+Ouvrir `Firefox` puis accéder à l'interface d'administration pfSense via le site web [http://192.168.1.1/](http://192.168.1.1/). Les identifiants de connexion par défaut son `admin:pfsense`.
+
+A ce stade, pfSense est paramétré par défaut. Il faut donc passer par quelques configuration.
+
+Pour une configuration de base, laisser les champs avec leurs valeurs par défaut. Ne modifier que le `hostname` et bien entendu le mot de passe admin.
+
+Une fois la configuration terminé, se render sur `Firewall`>`NAT` puis cliquer sur le bouton `Add`.
+
+Dans `Destination port range`, renseigner les valeurs `From port: 222` et `To port: 222`.
+
+Puis dans `Redirect target IP`, spécifier l'adresse IP du jumphost (exemple `192.168.1.102)`.
+
+Dans `Redirect target port`, spécifier le port SSH soit `22`.
+
+Cliquer sur le bouton `Save` pour valider et sur le bpouton `Apply Changes` pour charger la configuration immédiatement.
+
+A présent, verifier que tout fonctionne en se connectant en SSH sur le port 222 du serveur (exemple `37.x.x.x:222`).
